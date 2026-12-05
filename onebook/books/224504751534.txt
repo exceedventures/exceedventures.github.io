@@ -1,0 +1,106 @@
+The Latest Developments at Elon Musk's Neuralink
+1. What Is Neuralink?
+Elon Musk founded Neuralink in 2016.
+The company's goal was to develop brain-computer interface (BCI) technology that directly connects the human brain to computers.
+The technology involves implanting a chip in the brain, which is why it is also commonly called a brain implant.
+The initial goal is to help people who are mentally alert but physically paralyzed, such as those with spinal cord injuries or strokes, communicate and express themselves.
+The brain is made up of nerve cells called neurons, which transmit information through electrical signals.
+These electrical signals generate patterns that can be detected by electrodes if they are implanted close enough to the neurons.
+Neuralink implants ultra-thin electrode threads, thinner than a human hair, into the brain's motor cortex. These electrodes pick up electrical signals and transmit them to an external device, allowing the user to control computers and other equipment with their thoughts.
+Because the brain contains billions of neurons, a large number of electrodes are needed.
+The initial N1 implant, also known as The Link, had 1,024 electrodes distributed across 64 threads.
+Since implanting these tiny threads manually would be extremely difficult, Neuralink developed a specialized surgical robot to perform the procedure.
+During actual surgeries, the robot used AI-assisted brain scanning to identify blood vessels and successfully inserted the electrode threads without damaging them.
+Musk has claimed that the procedure is as simple as LASIK eye surgery and causes virtually no lasting side effects.
+However, even if the electrode implantation itself is relatively straightforward, the overall surgery is not necessarily simple.
+The procedure involves a craniotomy, in which a circular section of the skull is opened.
+The surgeon opens the scalp, removes a coin-sized section of the skull, inserts the electrodes through the opening, places a wireless communication unit inside the skull, and then closes the scalp.
+Once the device is positioned beneath the scalp and the hair grows back, it becomes difficult to tell from the outside that the person has undergone surgery.
+Charging is wireless, much like charging a smartphone.
+Users only need to wear a cap equipped with a wireless charging device for about 45 minutes a day. Most people do this when they are getting ready to sleep.
+In the early days, the device needed to be charged every five hours. Now, a 45-minute charge is enough to keep it running throughout the day.
+Neuralink introduced the product under the name Telepathy.
+2. The First Human Patients
+In May 2023, the U.S. Food and Drug Administration (FDA) approved a clinical trial of Telepathy involving people with paralysis.
+The first patient was a 29-year-old quadriplegic who had lost the ability to move below his shoulders following a diving accident.
+He has said that he uses Telepathy for more than 10 hours a day to control his computer, play games, manage his schedule, and perform other tasks.
+In an interview, he explained that his ability to operate the device improved significantly about a year after surgery, making it much more comfortable and convenient to use.
+The second patient was a completely paralyzed man named Alex.
+Alex was discharged from the hospital just one day after the implant surgery. Less than five minutes after connecting the chip to his computer, he was already controlling the cursor with his thoughts.
+He later demonstrated himself playing Counter-Strike 2, showing that he could move around, aim at targets, and shoot just like an ordinary gamer.
+The third patient, Brad Smith, had ALS (amyotrophic lateral sclerosis), which had left him completely paralyzed and unable to speak.
+With the help of an AI-powered voice feature, he became able to communicate verbally again.
+He has even edited YouTube videos using nothing but his thoughts.
+The speech function is designed to help people who have difficulty communicating due to conditions such as ALS, stroke, spinal cord injuries, and cerebral palsy.
+A patient who underwent the procedure in January 2026 regained the ability to speak, and on March 24, Musk shared video evidence of the achievement.
+The system was trained using recordings of the patient's voice from before the illness. This allowed the AI to reproduce his own natural voice, making it possible for him to speak again in the voice he had before becoming ill.
+Another ALS patient, Nick Ray, demonstrated how he could live independently using a robotic arm for eight hours a day over three consecutive days.
+He showed himself putting on a cap by himself, picking up a cup, drinking through a straw, using a microwave, and opening a refrigerator.
+John Noble, who is paralyzed below the shoulders due to a spinal cord injury, has even returned to participating in World of Warcraft raids.
+Musk had originally promised to implant Telepathy in 30 people by the end of 2025. In reality, the number exceeded 30 only in late November 2026.
+Progress is being made, but the schedule has taken longer than expected. This is another example of what people often call "Elon Time."
+So far, there have been no reports of serious adverse events, and the first patient is approaching three years since receiving the implant.
+3. A Major Change in the Surgical Procedure
+One of the biggest developments has been a change in the surgical technique.
+The brain is protected by a tough membrane beneath the skull called the dura mater.
+In the original procedure, cutting through this membrane was one of the most delicate parts of the surgery and required careful manual work.
+Starting in May 2026, Neuralink changed its approach. Instead of cutting open the dura mater, the company developed a method of inserting the electrode threads directly through the membrane.
+The new technique uses infrared angiography to identify the locations of blood vessels beneath the dura mater. Optical coherence tomography (OCT) is also used to measure the distance from the surface of the dura mater to the cerebral cortex.
+By accurately identifying the appropriate insertion points, the surgical robot can now implant the electrodes without cutting through the protective membrane.
+One patient who underwent surgery using this new technique was able to move a computer cursor with his thoughts just one hour after the operation.
+4. The Next-Generation Implant: Three Times More Channels
+In January 2026, Musk announced that a next-generation implant with three times the performance of the existing device would be released within the year.
+In September 2026, Neuralink successfully implanted a new device with 3,000 channels in a trial participant, compared with the 1,024 channels in the previous version.
+Having more channels offers several important advantages.
+Moving a cursor up, down, left, and right or clicking a button does not require a huge number of signals. However, controlling the individual joints and fingers of a robotic arm requires far more signals.
+A higher channel count also means greater potential resolution for artificial vision.
+Each electrode can roughly correspond to a single point of information on a visual display. In that sense, the number of channels determines the potential image resolution.
+With enough channels, it may also become possible to connect multiple brain regions simultaneously, including those responsible for movement, speech, and vision.
+Musk has presented a roadmap to increase the number of electrodes to 10,000 by January 2027 and 25,000 by 2028.
+However, increasing the channel count also means processing more data, consuming more power, and generating more heat inside the chip.
+The key to solving these problems is improving chip efficiency.
+5. Samsung Electronics and the Next-Generation Neuralink Chip
+Samsung Electronics' foundry division has reportedly been selected as a supplier for Neuralink's next-generation chips.
+According to reports, Samsung began developing the next-generation Neuralink chip using its 4-nanometer manufacturing process in late 2025.
+The company is reportedly expected to ship test chips in the first half of 2027 and begin mass production toward the end of 2027.
+The performance of Samsung's next-generation chips is expected to be sufficient to support Neuralink's target of 25,000 channels by 2028.
+The chip supply contract itself may not generate particularly significant revenue for Samsung.
+However, the more important point is that cooperation between Elon Musk and Samsung Electronics appears to be expanding.
+The key feature of Samsung's next-generation chip is its ability to support two-way communication.
+Previous chips manufactured by TSMC were essentially one-way systems. They could read signals coming from the brain and translate them into commands for external devices.
+For example, even if a user could grab a cup with a robotic arm, they would not actually feel that they had grabbed it. They would have to rely on a screen or visual feedback to judge how much force to apply.
+Samsung's next-generation chip is designed to go a step further by writing information back into the brain, allowing signals to travel in both directions.
+This means the brain could receive feedback about whether a robotic finger has touched an object and how firmly it is gripping it.
+In other words, users could potentially feel sensations through the robotic hand and perform delicate movements with much greater precision.
+Another potential application is vision restoration.
+With a next-generation chip, camera images could be converted into electrical stimulation patterns and delivered directly to the visual cortex.
+This could potentially restore a form of artificial vision.
+Musk has named Neuralink's vision-restoration product Blindsight.
+6. Neuralink's Long-Term Vision: AI and Robotics
+Musk's goal is to connect Neuralink to deeper regions of the brain using 25,000 channels by 2028 and integrate the technology with AI.
+As the ultimate step, he has also discussed combining Neuralink technology with Tesla's humanoid robot, Optimus.
+The idea is to create a future in which humans can interact with and control advanced robotic systems through direct brain-computer connections.
+7. New Clinical Trials and the Road to Commercialization
+On November 10, 2026, Neuralink registered a new clinical trial called PRIME2, expanding its target patient population to include people with disabilities resulting from strokes. The company began recruiting up to 10 participants.
+On November 25, 2026, the U.S. FDA approved Neuralink's LINK pivotal trial for people with complete paralysis caused by ALS.
+A pivotal trial is an important late-stage clinical study used to determine whether a medical device can be approved for commercial sale.
+It provides the evidence the FDA needs to make its final decision on whether to authorize the product for marketing.
+In terms of the drug development process, a pivotal trial is broadly comparable to a Phase 3 clinical trial.
+Participants will be followed for 24 months, so it will likely take at least another two to three years before the results are available and commercial approval can be obtained.
+There is still a considerable amount of time before the product reaches the market. However, this marks an important transition from experimental research toward the formal commercialization process.
+The initial commercial price is estimated to be around $50,000, including insurance-related costs.
+Musk has said that he eventually wants to bring the price down to just a few thousand dollars.
+8. China Is Also Catching Up in Brain Implant Technology
+China is rapidly catching up with the United States in brain implant technology.
+Beinao No. 1, jointly developed by the China Institute for Brain Research (CIBR) and the state-owned company NeuCyber NeuroTech, completed its first human implantation in March 2025.
+China appears to be placing greater emphasis on applications beyond medical treatment.
+One of its goals is to implant brain-computer interfaces in healthy individuals so that they can control robots and drones using nothing but their thoughts.
+This means brain implant technology could eventually expand into military applications as well.
+9. My Final Thoughts
+When Neuralink was first announced, many people were skeptical of Elon Musk. The general reaction was something along the lines of, "Musk makes a lot of promises, but most of what he says is nonsense."
+Neuralink has also been affected by what people call "Elon Time," with its development schedule taking longer than originally promised.
+Nevertheless, the company is making real progress and continues to deliver on many of its promises.
+Samsung Electronics' foundry division, which has been struggling with losses, also seems to be showing signs of renewed momentum.
+More importantly, if brain implants are eventually combined with AI, robots, and drones, the nature of warfare could change completely.
+The ability to connect the human brain directly to machines could fundamentally transform not only medicine and human communication but also robotics, artificial intelligence, and military technology.
+We are still in the early stages, but the developments are worth watching closely.
