@@ -1,0 +1,96 @@
+Winter Oysters and Norovirus
+In 1929, a peculiar illness began appearing repeatedly during the winter months in the United States.
+People who had been perfectly healthy would suddenly develop vomiting and diarrhea. After a few days, they would usually recover on their own.
+Because the illness occurred frequently during winter, it became known as Winter Vomiting Disease.
+At the time, however, nobody knew exactly what caused it.
+In 1968, an outbreak of gastroenteritis occurred at an elementary school in Norwalk, Ohio.
+About 50% of the students developed symptoms such as vomiting, diarrhea, and abdominal pain, but bacterial tests failed to identify the cause.
+In 1972, researchers at the U.S. National Institutes of Health successfully identified a virus by examining stool samples from patients under an electron microscope.
+The virus was initially named the Norwalk virus after the location of the outbreak. It eventually became known as norovirus.
+Norovirus is a small RNA virus surrounded by a tough protein shell, almost like a turtle's protective shell.
+Because of this sturdy outer shell, the virus is highly resistant to environmental conditions and is not easily eliminated by ordinary alcohol-based disinfectants.
+One of the most alarming characteristics of norovirus is that it takes only a tiny amount of the virus to cause an infection.
+According to Korea's Ministry of Food and Drug Safety, infection can occur with as few as 10 to 100 viral particles.
+A single gram of an infected person's stool can contain hundreds of millions of viral particles. This means that even one infected person can release an enormous number of viruses into the environment.
+There are also many different genotypes of norovirus, so getting infected once does not mean you are immune to future infections.
+The World Health Organization (WHO) has previously estimated that norovirus causes approximately 200,000 deaths worldwide each year.
+In low-income countries with inadequate medical care and sanitation, norovirus can become a serious, potentially fatal disease.
+How Oysters Become Contaminated
+Norovirus infections are often associated with oysters, but that does not mean the virus originates in oysters.
+Human feces are the primary source of norovirus contamination.
+When someone infected with norovirus uses the toilet, the virus enters the sewage system.
+If the wastewater is not properly treated, it can eventually flow through rivers and into the sea.
+During periods of heavy rainfall, sewage systems can exceed their capacity, allowing untreated or inadequately treated wastewater to enter coastal waters.
+In fishing villages, insufficient wastewater treatment facilities and poorly maintained septic systems can also contribute to the problem.
+Another possible route of contamination involves people working on fishing boats or aquaculture facilities who relieve themselves on board and discharge human waste directly into the sea.
+Unlike fish, oysters do not swim around looking for food. Instead, they draw in seawater and feed by filtering out phytoplankton and organic matter.
+A single oyster can filter up to 189 liters of seawater per day.
+In a sense, oysters are nature's water purification systems.
+The problem is that seawater contains more than just plankton.
+If norovirus is present in the water, oysters can accumulate the virus while filtering out their food.
+Because oysters filter such large volumes of water every day, even tiny concentrations of the virus in seawater can become concentrated inside their bodies.
+Unlike fish, which are often eaten after their internal organs have been removed, oysters are commonly consumed whole, including their digestive organs.
+When we eat an oyster, we also consume the parts where the virus may have accumulated.
+Why Depuration Does Not Always Work
+In the past, people believed that placing oysters in clean seawater could remove norovirus.
+The idea was that since oysters are living organisms, continuously filtering clean seawater would allow them to flush contaminants out of their bodies.
+Facilities designed to reduce contaminants in oysters through this process are called depuration facilities.
+They supply clean seawater treated with methods such as ultraviolet disinfection to special purification tanks, where live oysters are allowed to filter the water for a certain period.
+Depuration is quite effective at reducing bacteria such as E. coli.
+However, norovirus does not leave the oysters as easily as expected.
+In one study, British researchers collected 844 oyster samples over two years from 39 oyster-producing areas and tested them for norovirus.
+Norovirus genetic material was detected in 643 samples, representing 76% of the total. Both the frequency of detection and the amount of virus detected increased significantly during winter.
+Researchers at France's marine research institute, IFREMER, discovered that the digestive tissues of oysters contain special sugar structures that can bind to norovirus.
+In other words, oysters do not simply swallow the virus and store it inside their bodies. They also have structures that can trap and retain the virus in their tissues.
+Follow-up studies revealed that these structures vary depending on the season.
+The structures that bind norovirus to oysters are particularly abundant from late winter through spring.
+Most bacterial food poisoning cases occur during the warmer summer months. Norovirus, however, follows the opposite pattern: it is much more common in winter.
+In that sense, norovirus is a virus that thrives during the winter season.
+Korea's Oyster Industry and International Sanitation Concerns
+In March 2012, the U.S. Food and Drug Administration (FDA) conducted a sanitation inspection of shellfish-producing areas along Korea's southern coast that supplied products for export to the United States.
+Of the 167 villages inspected, only 76 had wastewater treatment facilities.
+That meant that just 45.6% of the villages had such facilities.
+After the FDA banned imports of Korean shellfish, Gyeongsangnam-do Province took measures to address the problem, including distributing 2,500 portable toilets to fishing boats.
+Recognizing Korea's improvements in sanitation management, the FDA decided to resume imports of Korean shellfish in February 2013.
+Although exports resumed, the norovirus problem was not completely resolved.
+More recently, Korea has been receiving an increasing number of FDA observations.
+After one observation in 2012, there were no further issues for 11 years. However, one observation was recorded in 2023, two in 2024, and three in 2025.
+In March 2026, the FDA sent an inspection team to Korea.
+The team visited Tongyeong and other areas to inspect sanitation conditions at wastewater treatment facilities near oyster farms, systems for managing human waste at sea, and oyster processing plants.
+The FDA inspection reportedly went well.
+However, on June 11, 2026, a problem emerged not in the United States but in the European Union.
+The EU issued a norovirus alert concerning frozen oysters from Korea and ordered a recall.
+Norovirus is not a problem unique to Korea.
+Similar incidents occur repeatedly in countries where raw oysters are popular, including France, the United Kingdom, Japan, and the United States.
+When the European Food Safety Authority examined oyster-producing areas across Europe, it found that norovirus was detected in approximately 35% of the samples.
+Even Europe, which has stringent sanitation controls, has not been able to eliminate the norovirus problem completely.
+Raw Oysters vs. Oysters Intended for Cooking
+If you look at oysters sold in Korea, you will often see labels indicating whether they are intended for raw consumption or must be cooked.
+Oysters labeled "For Cooking Only" must be thoroughly cooked before eating.
+One of the measures used to manage oysters harvested from areas where norovirus has been detected is to designate them for cooking rather than raw consumption.
+However, even oysters labeled as suitable for raw consumption are not guaranteed to be completely free of norovirus.
+This is because food safety monitoring relies on sampling and testing production areas and products, rather than testing every single oyster.
+The safest way to eliminate norovirus is to cook oysters thoroughly before eating them.
+To reliably inactivate norovirus, the internal temperature of the oyster must reach 85°C (185°F) and remain at that temperature for at least one minute.
+Simply dropping oysters into boiling water and immediately taking them out is not enough. They should generally remain in boiling water for around three to five minutes.
+The same precaution applies to grilled oysters and steamed oysters. Rather than eating them as soon as their shells open, it is safer to make sure the meat inside is thoroughly cooked.
+You can also use an inexpensive probe thermometer, which typically costs around 10,000 to 20,000 won, to check the internal temperature.
+A Surge in Norovirus Cases in Korea
+On December 4, 2026, Korea's Korea Disease Control and Prevention Agency (KDCA) issued a public advisory warning about an increase in norovirus infections.
+The number of norovirus cases has been rising rapidly.
+Symptoms usually appear between 12 and 48 hours after infection.
+The illness often begins suddenly with vomiting and watery diarrhea, accompanied by abdominal pain, fever, and chills.
+Most people recover within one to three days. However, infants, young children, older adults, and people with weakened immune systems may become severely dehydrated and require hospitalization.
+Antibiotics are designed to treat bacterial infections, so they are ineffective against norovirus.
+The key to treatment is replacing the fluids and electrolytes lost through vomiting and diarrhea.
+Are Triploid Oysters and Rock Oysters Safer?
+Some people claim that triploid oysters and rock oysters are less likely to cause norovirus infections.
+Triploid oysters are oysters that have been bred to be sterile, meaning they cannot reproduce normally.
+Because they do not use energy for spawning, they can devote more energy to growth.
+Ordinary oysters lose body mass and become less flavorful during their summer spawning season. Triploid oysters, however, do not go through the same spawning cycle, allowing them to maintain their quality even during summer.
+Rock oysters, meanwhile, are a type of oyster whose peak season is summer.
+Since norovirus is less prevalent during the summer months, eating triploid oysters or rock oysters during that season may reduce the risk of infection.
+However, during winter, triploid oysters and rock oysters are said to offer little advantage over ordinary oysters in terms of norovirus risk.
+One Last Thought
+Whenever I went down to Busan for the year-end holidays, one of my favorite things to do was to start the evening with grilled beef intestines at Jagalchi Market and then head to Oyster Tent No. 54 in Nampo-dong for a second round of raw oysters and steamed oysters. A plate of steamed oysters cost just 12,000 won for two servings.
+This year, though, I think I'll skip the raw oysters and stick to the steamed ones.
