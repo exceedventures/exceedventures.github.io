@@ -1,0 +1,45 @@
+< Game Theory >
+In 1944, John von Neumann and Oskar Morgenstern published a book titled Theory of Games and Economic Behavior.
+This book laid the theoretical foundation for game theory, which is based on the idea that people are fundamentally self-interested and tend to make decisions according to their potential gains and losses.
+During World War II, American physicist Philip Morse helped develop game theory further by applying it to actual submarine warfare.
+Although game theory was initially developed for military applications, its value was soon recognized, and its applications expanded into politics, economics, business management, and many other fields.
+Game theory is based on the idea that the outcome of an action is not determined solely by what I do, but also by how the other person responds, just as in a game. It uses mathematical analysis to identify the most rational course of action that maximizes my own benefits, taking into account the possible responses of others.
+This idea can be expressed in one sentence:
+"I think that you think that I am thinking about what you are thinking."
+To illustrate this idea, consider traveling to your hometown during a major holiday in Korea, when millions of people hit the road at the same time.
+You might think, "If I leave late, the roads will be packed, so I should leave early in the morning."
+But if everyone else thinks the same way and leaves at dawn, the roads will be just as congested.
+So you might take their decisions into account and think several steps ahead: "Maybe I should leave the night before, or perhaps I should wait and leave later."
+This is an example of anticipating the other person's moves and adjusting your own strategy accordingly.
+The problem, of course, is that if most people think one step further, just as I do, and decide to leave the night before, then everyone ends up doing exactly the same thing, and the whole strategy becomes pointless.
+Over time, various game theory strategies were developed, and they began competing against one another.
+In 1980, American political scientist Robert Axelrod organized a computer-based game theory simulation tournament.
+Different programs competed against each other using different strategies over 200 rounds of a two-choice game. The program with the highest total score at the end was declared the winner.
+The scoring system worked as follows:
+If both sides cooperated, each received 3 points.
+If one side cooperated while the other defected, the cooperating side received 0 points and the defecting side received 5 points.
+If both sides defected, each received 1 point.
+In this simulation tournament, Professor Anatol Rapoport of the University of Toronto entered a program called Tit for Tat, which took first place with a score of 504.5 points.
+A remarkably simple and intuitive strategy had emerged, one that proved to be one of the most powerful approaches in game theory.
+The expression Tit for Tat means responding to someone in the same way they treated you. In Korean, it is similar to the expression, "An eye for an eye, a tooth for a tooth."
+The strategy itself is simple.
+First, cooperate with the other side.
+If the other side cooperates, continue cooperating.
+If the other side defects, immediately defect in return.
+However, if the other side changes its mind and starts cooperating again, immediately resume cooperation as well.
+The basic principles are:
+Do not create unnecessary conflict in the beginning. Cooperate as much as possible.
+If the other side betrays you, retaliate immediately.
+After retaliating, if the other side acknowledges its mistake, seeks reconciliation, and shows a willingness to cooperate again, resume cooperation without holding a grudge.
+The important thing is to make your response clear enough that the other side understands your strategy: if they betray you, you will definitely retaliate.
+There has yet to be a competing strategy that has clearly surpassed this theory, and similar principles have become a fundamental part of the strategic thinking of major powers, including the United States.
+One particularly important point is that after retaliating, if the other side asks for reconciliation, you should not continue punishing them out of resentment, saying, "You betrayed me, so now you should suffer a little longer."
+The key is to restore the relationship cleanly while making it clear that if they betray you again, the retaliation will be even stronger.
+Always being nice to others, treating them with goodwill, and simply laughing off the harm they cause does not necessarily make you a good person. In many cases, it just makes you an easy target for exploitation.
+There is no need to hurt others first. However, if someone deliberately harms you, you need to respond firmly and make it clear that you are not someone they can take advantage of.
+That does not mean you have to remain enemies for the rest of your lives.
+If the other person admits their mistake and makes an effort to reconcile, you can treat them as you did before.
+Of course, your feelings toward that person may not be exactly the same as they were before. Nevertheless, you can choose to move on and treat them normally again.
+A Final Thought
+Perhaps we need the Tit for Tat strategy in everyday life as well.
+We live in a world where many people are more likely to take advantage of someone who is unconditionally kind than to appreciate that person's goodwill. Being kind does not mean allowing others to walk all over you.
